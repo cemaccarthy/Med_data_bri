@@ -3,7 +3,36 @@
  "version": "3.4",
  "durUnit": "std",
  "month": "2026-12",
- "doses": [],
+ "doses": [
+  {
+   "id": "56585e94-6e3f-4bf8-ad83-05789e6a3a67",
+   "takenAt": 1798499365954,
+   "note": "Best taken without food for fastest onset.",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "35 mg",
+    "release": "ir",
+    "shape": "tablet",
+    "color": "#ff9f43",
+    "color2": "#4a6fe3",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 240,
+     "fade": 150
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798499365955
+  }
+ ],
  "tombs": [
   {
    "id": "d:fa1a2faa-ff9e-4620-acdf-2d582926e987",
