@@ -78,6 +78,25 @@
     "fade": 240
    },
    "updatedAt": 1798493415322
+  },
+  {
+   "id": "459232da-8d8b-479d-b085-66657bcc0807",
+   "order": 4,
+   "name": "Pregabalin",
+   "dose": "",
+   "note": "Best taken on an empty stomach.",
+   "release": "",
+   "shape": "capsule",
+   "color": "#e0263a",
+   "color2": "#f4f1ea",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 90,
+    "peak": 420,
+    "fade": 210
+   },
+   "updatedAt": 1798495977175
   }
  ],
  "tombs": []
