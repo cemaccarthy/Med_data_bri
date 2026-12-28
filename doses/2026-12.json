@@ -3,7 +3,36 @@
  "version": "3.2",
  "durUnit": "std",
  "month": "2026-12",
- "doses": [],
+ "doses": [
+  {
+   "id": "021c75da-e690-4be3-b952-7745ea82af3a",
+   "takenAt": 1798495977175,
+   "note": "Best taken on an empty stomach.",
+   "med": {
+    "name": "Pregabalin",
+    "dose": "",
+    "release": "",
+    "shape": "capsule",
+    "color": "#e0263a",
+    "color2": "#f4f1ea",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798495977175
+  }
+ ],
  "tombs": [
   {
    "id": "d:fa1a2faa-ff9e-4620-acdf-2d582926e987",
