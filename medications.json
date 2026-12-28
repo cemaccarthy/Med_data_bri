@@ -26,7 +26,7 @@
    "id": "0b715723-b7e5-4c50-85d9-d588ca285590",
    "order": 1,
    "name": "Dextroamphetamine",
-   "dose": "10 mg",
+   "dose": "",
    "note": "Best taken without food for fastest onset.",
    "release": "ir",
    "shape": "tablet",
@@ -39,7 +39,7 @@
     "peak": 240,
     "fade": 150
    },
-   "updatedAt": 1798492964454
+   "updatedAt": 1798496283972
   },
   {
    "id": "f0cec28b-ca85-46b5-874e-a3eb0ec83309",
