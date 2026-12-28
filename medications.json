@@ -59,6 +59,25 @@
     "fade": 210
    },
    "updatedAt": 1798493228607
+  },
+  {
+   "id": "9b076bfb-c52c-4da3-bb55-2a0c2c957d28",
+   "order": 3,
+   "name": "Lisdexamphetamine",
+   "dose": "",
+   "note": "",
+   "release": "",
+   "shape": "capsule",
+   "color": "#3ecf8e",
+   "color2": "#f4f1ea",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 180,
+    "peak": 300,
+    "fade": 240
+   },
+   "updatedAt": 1798493415322
   }
  ],
  "tombs": []
