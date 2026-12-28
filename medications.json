@@ -2,6 +2,26 @@
  "app": "Kurve",
  "version": "2.5",
  "durUnit": "std",
- "meds": [],
+ "meds": [
+  {
+   "id": "d8ec66c6-4c45-4da5-a81a-56aadb6267d6",
+   "order": 0,
+   "name": "Dextroamphetamine",
+   "dose": "",
+   "note": "Take on an empty stomach. Food may effect the release of the extended-release beads.",
+   "release": "er",
+   "shape": "capsule",
+   "color": "#ff9f43",
+   "color2": "#ffde17",
+   "route": "Oral",
+   "routeOther": "",
+   "t": {
+    "rise": 90,
+    "peak": 420,
+    "fade": 210
+   },
+   "updatedAt": 1798492499216
+  }
+ ],
  "tombs": []
 }
