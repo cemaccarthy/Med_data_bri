@@ -3,36 +3,7 @@
  "version": "3.2",
  "durUnit": "std",
  "month": "2026-12",
- "doses": [
-  {
-   "id": "073735be-f54f-4247-92d7-2e5242d1e2de",
-   "takenAt": 1798496054216,
-   "note": "",
-   "med": {
-    "name": "Hydromorphone",
-    "dose": "",
-    "release": "ir",
-    "shape": "shield",
-    "color": "#f4f1ea",
-    "color2": "#f4f1ea",
-    "route": "Oral",
-    "routeOther": "",
-    "t": {
-     "rise": 30,
-     "peak": 150,
-     "fade": 120
-    }
-   },
-   "alerted": {
-    "peak": false,
-    "down": false,
-    "off": false
-   },
-   "lastPhase": "up",
-   "dismissed": false,
-   "updatedAt": 1798496054216
-  }
- ],
+ "doses": [],
  "tombs": [
   {
    "id": "d:fa1a2faa-ff9e-4620-acdf-2d582926e987",
@@ -58,6 +29,11 @@
    "id": "d:021c75da-e690-4be3-b952-7745ea82af3a",
    "at": 1798495982773,
    "takenAt": 1798495977175
+  },
+  {
+   "id": "d:073735be-f54f-4247-92d7-2e5242d1e2de",
+   "at": 1798496063335,
+   "takenAt": 1798496054216
   }
  ]
 }
