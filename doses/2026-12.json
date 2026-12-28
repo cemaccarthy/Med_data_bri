@@ -5,22 +5,22 @@
  "month": "2026-12",
  "doses": [
   {
-   "id": "021c75da-e690-4be3-b952-7745ea82af3a",
-   "takenAt": 1798495977175,
-   "note": "Best taken on an empty stomach.",
+   "id": "073735be-f54f-4247-92d7-2e5242d1e2de",
+   "takenAt": 1798496054216,
+   "note": "",
    "med": {
-    "name": "Pregabalin",
+    "name": "Hydromorphone",
     "dose": "",
-    "release": "",
-    "shape": "capsule",
-    "color": "#e0263a",
+    "release": "ir",
+    "shape": "shield",
+    "color": "#f4f1ea",
     "color2": "#f4f1ea",
     "route": "Oral",
     "routeOther": "",
     "t": {
-     "rise": 90,
-     "peak": 420,
-     "fade": 210
+     "rise": 30,
+     "peak": 150,
+     "fade": 120
     }
    },
    "alerted": {
@@ -30,7 +30,7 @@
    },
    "lastPhase": "up",
    "dismissed": false,
-   "updatedAt": 1798495977175
+   "updatedAt": 1798496054216
   }
  ],
  "tombs": [
@@ -53,6 +53,11 @@
    "id": "d:7f8183e4-3b23-4595-b664-56e36ba51936",
    "at": 1798493418671,
    "takenAt": 1798493415322
+  },
+  {
+   "id": "d:021c75da-e690-4be3-b952-7745ea82af3a",
+   "at": 1798495982773,
+   "takenAt": 1798495977175
   }
  ]
 }
