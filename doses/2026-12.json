@@ -31,34 +31,6 @@
    "lastPhase": "peak",
    "dismissed": false,
    "updatedAt": 1798507741813
-  },
-  {
-   "id": "76b7b086-54ed-415d-9e96-68852a3a2168",
-   "takenAt": 1798514861848,
-   "note": "",
-   "med": {
-    "name": "Hydromorphone",
-    "dose": "20 mg",
-    "release": "ir",
-    "shape": "shield",
-    "color": "#f4f1ea",
-    "color2": "#f4f1ea",
-    "route": "Intranasal",
-    "routeOther": "",
-    "t": {
-     "rise": 30,
-     "peak": 150,
-     "fade": 120
-    }
-   },
-   "alerted": {
-    "peak": false,
-    "down": false,
-    "off": false
-   },
-   "lastPhase": "up",
-   "dismissed": false,
-   "updatedAt": 1798514861849
   }
  ],
  "tombs": [
@@ -91,6 +63,11 @@
    "id": "d:073735be-f54f-4247-92d7-2e5242d1e2de",
    "at": 1798496063335,
    "takenAt": 1798496054216
+  },
+  {
+   "id": "d:76b7b086-54ed-415d-9e96-68852a3a2168",
+   "at": 1798514882284,
+   "takenAt": 1798514861848
   }
  ]
 }
