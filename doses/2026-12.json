@@ -52,13 +52,13 @@
     }
    },
    "alerted": {
-    "peak": false,
-    "down": false,
+    "peak": true,
+    "down": true,
     "off": false
    },
-   "lastPhase": "up",
+   "lastPhase": "down",
    "dismissed": false,
-   "updatedAt": 1798520418703
+   "updatedAt": 1798543995680
   },
   {
    "id": "7324a6b3-fabb-44ae-93eb-c06dedb981a4",
