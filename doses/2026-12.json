@@ -1,6 +1,6 @@
 {
  "app": "Kurve",
- "version": "3.4",
+ "version": "3.5",
  "durUnit": "std",
  "month": "2026-12",
  "doses": [
@@ -24,13 +24,13 @@
     }
    },
    "alerted": {
-    "peak": false,
+    "peak": true,
     "down": false,
     "off": false
    },
-   "lastPhase": "up",
+   "lastPhase": "peak",
    "dismissed": false,
-   "updatedAt": 1798499365955
+   "updatedAt": 1798507741813
   }
  ],
  "tombs": [
