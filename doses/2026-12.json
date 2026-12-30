@@ -171,6 +171,34 @@
    "lastPhase": "up",
    "dismissed": false,
    "updatedAt": 1798577962331
+  },
+  {
+   "id": "bb792fc8-e986-44bc-8236-7f633c6fb99a",
+   "takenAt": 1798672740000,
+   "note": "Take on an empty stomach. Food may effect the release of the extended-release beads.",
+   "med": {
+    "name": "Dextroamphetamine",
+    "dose": "60 mg",
+    "release": "er",
+    "shape": "capsule",
+    "color": "#ff9f43",
+    "color2": "#ffde17",
+    "route": "Oral",
+    "routeOther": "",
+    "t": {
+     "rise": 90,
+     "peak": 420,
+     "fade": 210
+    }
+   },
+   "alerted": {
+    "peak": false,
+    "down": false,
+    "off": false
+   },
+   "lastPhase": "up",
+   "dismissed": false,
+   "updatedAt": 1798672859194
   }
  ],
  "tombs": [
